@@ -70,15 +70,15 @@ try{
 (() => {
   if (!document.querySelector('script[data-olv-english-videos]')) {
     const script = document.createElement('script');
-    script.src = '/igcsepakistanstudies/video-library/student-videos.js?v=307b9f4585';
+    script.src = '/igcsepakistanstudies/video-library/student-videos.js?v=4e14846b8a';
     script.dataset.olvEnglishVideos = 'true';
     document.head.append(script);
   }
   for (const nav of document.querySelectorAll('.course-nav')) {
-    continue;   // this subject has no video lessons yet
+    if (nav.querySelector('[data-video-lessons]')) continue;
     const link = document.createElement('a');
     link.className = 'nav-primary'; link.dataset.videoLessons = '';
-    link.href = '/igcsepakistanstudies/video-library/'; link.textContent = 'Video Lessons';
+    link.href = '/igcsepakistanstudies/video-library/lessons.html'; link.textContent = 'Video Lessons';
     nav.insertBefore(link, nav.querySelector('.nav-dropdown'));
   }
 })();

@@ -44,7 +44,7 @@
     if (mounted.has(root)) return;
     mounted.add(root);
     const id = root.dataset.typeLesson || root.dataset.methodCard;
-    if (!/^Pakistan Studies-[A-Z0-9-]+$/.test(id || '')) return;
+    if (!/^PAK-[A-Z0-9-]+$/.test(id || '')) return;
     // The direct lesson link stays useful even if the catalogue cannot load.
     const page = base + 'english/' + id.toLowerCase() + '/index.html';
     const entry = node('aside', undefined, 'pak-teach-me-entry');

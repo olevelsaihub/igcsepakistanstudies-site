@@ -1,5 +1,5 @@
-import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=4e14846b8a';
-import { checkWrittenAnswer } from './written-response-core.mjs?v=4e14846b8a';
+import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=de2ced8c39';
+import { checkWrittenAnswer } from './written-response-core.mjs?v=de2ced8c39';
 
 const storageKey = 'igcsepakistanstudies-practice-results-v1';
 const markingApi = '/igcsepakistanstudies/';
